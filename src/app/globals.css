@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #1a56db;
+  --color-primary-light: #3b82f6;
+  --color-heading: #0f172a;
+  --color-body: #475569;
+  --color-bg: #f8faff;
+  --color-card: #ffffff;
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-poppins);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f8faff;
+  color: #475569;
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+::selection {
+  background: #1a56db;
+  color: white;
+}
+
+.card-shadow {
+  box-shadow: 0 8px 32px rgba(26, 86, 219, 0.1);
+}
+
+.gradient-section {
+  background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #f8faff 0%, #eef2ff 50%, #e0e7ff 100%);
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float 4s ease-in-out 1s infinite;
+}
+
+.animate-float-slow {
+  animation: float 5s ease-in-out 0.5s infinite;
+}
